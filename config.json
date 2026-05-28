@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggerdelete",
+        "uuid": 22468578,
+        "checksum": "16nu9t"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
